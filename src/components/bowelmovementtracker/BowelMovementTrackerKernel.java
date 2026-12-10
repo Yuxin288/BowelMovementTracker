@@ -1,3 +1,5 @@
+package components.bowelmovementtracker;
+
 import java.util.Iterator;
 
 import components.standard.Standard;
@@ -5,7 +7,7 @@ import components.standard.Standard;
 /**
  * Kernel interface for BowelMovementTracker.
  *
- * @mathmodel A set of dates and the count for each date
+ * @mathmodel A map from non-empty dates to nonnegative integer counts
  */
 public interface BowelMovementTrackerKernel
         extends Standard<BowelMovementTracker>, Iterable<String> {
@@ -18,7 +20,8 @@ public interface BowelMovementTrackerKernel
      * @param frequency
      *            the number of bowel movements
      * @updates this
-     * @requires date is not empty and is not in this and frequency >= 0
+     * @requires date is not null and is not empty and date is not in this and
+     *           frequency >= 0
      * @ensures the new record is added to this and all old records stay the
      *          same
      */
@@ -31,7 +34,7 @@ public interface BowelMovementTrackerKernel
      *            the date
      * @return the count of the removed record
      * @updates this
-     * @requires date is in this
+     * @requires date is not null and date is in this
      * @ensures the record for date is removed and all other records stay the
      *          same and removeRecord is the old count for date
      */
@@ -43,7 +46,7 @@ public interface BowelMovementTrackerKernel
      * @param date
      *            the date
      * @return the count for the date
-     * @requires date is in this
+     * @requires date is not null and date is in this
      * @ensures getFrequency is the count for date
      */
     int getFrequency(String date);
@@ -54,6 +57,7 @@ public interface BowelMovementTrackerKernel
      * @param date
      *            the date
      * @return true if the date is in this
+     * @requires date is not null
      * @ensures containsDate is true if and only if date is in this
      */
     boolean containsDate(String date);

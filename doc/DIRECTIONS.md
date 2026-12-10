@@ -76,18 +76,18 @@ a few sentences per question would be ideal.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+This project gave me a better understanding of how software is developed from an initial idea. Unlike regular class projects, I had to make more decisions about the design and functionality of my component.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+Realized that deciding what features to include was harder than implementing the methods. I addressed this by keeping the design simple and focusing on the main purpose of the component.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+This project made me realize how important planning is in software development. I still enjoy programming, but I now pay more attention to the design before starting to write code.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -95,25 +95,28 @@ a few sentences per question would be ideal.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+Improved my ability to break a project into smaller tasks and manage them step by step. I also became better at identifying problems and making design decisions.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Applied software design principles to a practical Java project.
+- Developed a reusable component for daily data tracking.
+- Created 37 test cases to verify component behavior.
+- Developed two applications for data collection and analysis.
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+This project helped me see the connection between software development and data analytics. I am more interested in how software can be used to collect, organize, and analyze data.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+I want to work on more projects that involve real-world data and improve my ability to solve practical problems. I can reach out to my professors and former internship coworkers for advice on what skills are useful in the industry.
 
 ## Assignment Advice
 

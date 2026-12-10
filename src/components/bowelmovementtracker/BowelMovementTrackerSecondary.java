@@ -1,3 +1,4 @@
+package components.bowelmovementtracker;
 
 /**
  * Secondary methods for BowelMovementTracker.
@@ -18,10 +19,15 @@ public abstract class BowelMovementTrackerSecondary
 
     @Override
     public final double averageFrequency() {
+        double total = 0.0;
         double average = 0.0;
 
+        for (String date : this) {
+            total += this.getFrequency(date);
+        }
+
         if (this.size() > 0) {
-            average = (double) this.totalFrequency() / this.size();
+            average = total / this.size();
         }
 
         return average;
